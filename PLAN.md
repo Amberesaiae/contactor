@@ -34,7 +34,7 @@ This is a sprint, not a month. Ideation must close fast; build must be a single 
 ## Phases
 - [x] Phase 1 — deep research (01 facts/census, 02 tech, 03 prior editions/agenda)
 - [~] Phase 1.5 — depth-read strongest competing BUIDLs: GitHub-visible field read 2026-12-01 (research/04 §2). DoraHacks still WAF-blocked for scripted fetch.
-- [~] Phase 2 — ideation drill done (research/04): planned first contact COLLIDES with Steward (mainnet-live) + Proceeds Auto-Forward. Proposal: the all-in (group pot / AND) contact. AWAITING Rafael's verdict.
+- [~] Phase 2 — ideation drill done (research/04): planned first contact COLLIDES with Steward (mainnet-live) + Proceeds Auto-Forward. Proposal: the all-in (group pot / AND) contact. SUPERSEDED: Set It and Forget It is about personal automations for YOURSELF; group pot dropped. See research/05 (field synthesis of 259 repos): LP-range is crowded; lead = cross-chain allocation contact (balances, percent-of-total, trim heaviest chain). AWAITING Rafael's verdict.
 - [ ] Phase 3 — stack/architecture verdict for the chosen concept
 - [ ] Build — single full loop first (origin event → RSC → callback, verified on Lasna), then product surface
 - [ ] Submission — Rafael's go required (owner-only)
