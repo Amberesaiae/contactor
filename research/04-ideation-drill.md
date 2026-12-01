@@ -1,5 +1,15 @@
 # 04 — Ideation drill: what should Contactor's first contact be?
 
+> **CORRECTION (2026-12-01, after re-reading the official /tracks page and the organiser blog word for word):**
+> Set It and Forget It is about **you, the crypto holder, and your own on-chain money and positions**. It is not about
+> business, and not about coordinating a group. The official wording is "build something useful **for yourself**",
+> "solves a problem **for you**", "a clear **personal** purpose", "is this something **you'd** actually leave running?".
+> The official example ideas are a **portfolio tracker**, an **LP position price alert**, and **custom rebalancing rules**.
+> research/01's list (payday splitter, savings skim, recurring payment, refill) was a wrong paraphrase, now fixed.
+> **Effect on §5:** the group pot (rent, gifts) depends on other people taking part, so it fits "for yourself" and
+> "you'd leave it running" weakly. Its strength, closing on a *combination* of events instead of one, still holds,
+> but it should be pointed at the user's **own portfolio across chains**. §5 is superseded until a re-run; see §7.
+
 Date: 2026-12-01 · Deadline: 2026-12-05 20:00 UTC (~4 days) · Track: Set It and Forget It
 Inputs: PLAN.md, research/01–03, and a fresh field sweep through public GitHub repos and dev.to posts.
 DoraHacks itself is still behind an AWS WAF "Human Verification" wall (HTTP 405 to scripted fetches), so the field
@@ -180,3 +190,15 @@ Steward set the bar there, and we won't match it in 4 days).
 - Sentinel (AI): https://github.com/Badutitem/sentinel-reactive · SUBSECOND: https://github.com/Zerxxz/subsecond
 - Reactive Guard: https://github.com/oktayudha05/reactive-guard · OmniStop: https://nassami1.github.io/omnistop/
 - Track brief: https://dorahacks.io/hackathon/reactive-omni-buildathon/tracks (search-indexed copy)
+
+## 7. Re-centred direction (pending a collision check)
+
+Keep Contactor's edge (a contact that closes on a *combination* of signals across chains), and aim it at the
+brief's own ideas: **your portfolio, spread over several chains, managed as one.**
+- **Lead candidate: cross-chain portfolio contact.** The reactive contract keeps a running tally of your positions on
+  Base, Unichain and Ethereum from their own events (portfolio tracker). When your *total* exposure breaks a rule you set,
+  e.g. "ETH above 60% of everything I hold", it trims on whichever chain is heaviest (custom rebalancing). One chain
+  can't see the whole portfolio, which makes the RSC load-bearing.
+- **Second candidate: LP position contact.** Your LP on Unichain leaves its range, liquidity is pulled and parked
+  automatically (the alert plus the action). Rangekeeper is already close to this.
+- Both still need the collision check against the field before Rafael decides.

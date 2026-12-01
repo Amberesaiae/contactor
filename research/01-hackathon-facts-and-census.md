@@ -15,7 +15,7 @@ Source: https://dorahacks.io/hackathon/reactive-omni-buildathon/
 
 ## Tracks (paraphrased briefs; full text on /tracks)
 1. **Every Second Counts** — time-sensitive DeFi on Unichain Sepolia and/or Base Sepolia (+ Ethereum Sepolia as origin). Reactive contract on Lasna watches origin events, callbacks in seconds. Must work with no off-chain keeper/bot/relayer. Brief ideas: stop-loss/take-profit, liquidation guard, cross-chain arbitrage, liquidity rebalancer.
-2. **Set It and Forget It** — personal automations, "standing order for crypto". Must run on a trigger (transfer, price threshold, schedule, any on-chain event), no cron/bot/off-chain service. Brief ideas: payday splitter, savings skim, recurring payment, low-balance refill.
+2. **Set It and Forget It** — CORRECTED 2026-12-01 from the live /tracks page and the organiser blog (the earlier paraphrase listed payday splitter / savings skim / recurring payment / low-balance refill; those ideas are NOT on the official page). Official: "Build something useful for yourself, on any supported chain … build a reactive contract that solves a problem for you. Latency matters less here than usefulness." Ideas: a portfolio tracker; an alert when a liquidity position hits a price; custom rebalancing rules; an automation nobody's thought of yet. Looking for: a tool you'd actually keep running; a clear personal purpose; a creative take on event-driven logic. Blog test: "is this something you'd actually leave running?"
 3. **Reactive Meets AI** — neural net + reactive contract. Model must actually do work (called from app or deployed accessibly); contract remains the enforcer/boss, model advises/scores.
 
 ## Judging — 1 to 5, four equally weighted criteria
